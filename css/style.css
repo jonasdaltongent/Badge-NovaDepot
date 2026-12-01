@@ -529,6 +529,8 @@ body:not([data-ai-hulp="aan"]) .ai-hulp { display: none !important; }
 .met-logo { white-space: nowrap; }
 .met-logo .logo { margin-right: .25em; }
 .md-balk .logo { margin-right: .3rem; }
+/* het logo van de plek waar de leerling de handeling doet, vooraan elke stap (Jonas, 01-12-2026) */
+.doe-tekst > .logo { width: 1.25em; height: 1.25em; margin-right: .45em; vertical-align: -.27em; }
 
 /* ==========================================================================
    Laag scherm (sinds 12-10-2026): leerlingen hebben 1280 x 800, in Chrome blijft ± 650 px hoogte
