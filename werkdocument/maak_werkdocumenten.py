@@ -43,17 +43,17 @@ UIT = os.path.join(HERE, "ON2_Naambadge.docx")
 LOGO = os.path.join(HERE, "..", "assets", "novadepot-logo.png")
 B = hs.BREEDTE
 
-# De criteria van lesvoorbereiding § 22 (samen 20): 4 · 1 · 2 · 3 · 2 · 2 · 2 · 2 · 2
+# De criteria van lesvoorbereiding § 22 (samen 20): 4 · 1 · 3 · 3 · 2 · 2 · 2 · 2 · 1
 CRITERIA = [
     ("Deel 1, vraag 1: bij elk van de 8 gegevens staat Ja of Nee, en de privégegevens zeggen Nee.", 4),
     ("Deel 1, vraag 2: ik leg uit waarom het gsm-nummer niet op de badge staat.", 1),
-    ("Deel 1, vraag 3: ik koos de goede badge, met twee redenen.", 2),
+    ("Deel 1, vraag 3: ik koos de goede badge, met twee redenen.", 3),
     ("Deel 2: het logo staat in de badge van Yasmine, past in het kader en is niet uitgerekt.", 3),
     ("Deel 2: BEZOEKER staat in een blauwe band; de naam is de grootste tekst en vet.", 2),
     ("Deel 2: het bedrijf, Komt voor: Tom Peeters en de datum staan op de badge, en geen privégegevens.", 2),
     ("Deel 3: de badge van Dirk heeft het logo, LEVERANCIER in een oranje band, en de naam groot en vet.", 2),
     ("Deel 3: het bedrijf, Toegang: alleen de laadkade en de datum staan op de badge, en vraag 2 is juist.", 2),
-    ("Deel 4: het codewoord en de exitvraag zijn ingevuld.", 2),
+    ("Deel 4: de exitvraag is juist.", 1),
 ]
 
 
@@ -316,10 +316,10 @@ ANTWOORDEN = [
     # Deel 1, vraag 2 (1 punt)
     "Iedereen die haar tegenkomt kan de badge lezen, en een gsm-nummer is een privégegeven (ook goed: dan kan iedereen "
     "haar bellen)." + TELT_NIET + "'omdat het niet nodig is' of 'omdat het te lang is', zonder iets over lezen of privé.",
-    # Deel 1, vraag 3 (2 punten: letter 1, elke reden 0,5)
+    # Deel 1, vraag 3 (3 punten: letter 1, elke reden 1)
     "B   (1 punt)",
     "B heeft het logo en de soort badge (BEZOEKER), of: de naam staat groot en vet, of: Komt voor staat erop "
-    "(0,5 per juiste reden, hoogstens 2 samen met de letter)",
+    "(1 per juiste reden, hoogstens 3 samen met de letter)",
     "B heeft geen gsm-nummer (privé), of een andere reden uit de lijst hierboven"
     + TELT_NIET + "'B ziet er mooi uit'.",
     # Deel 2 (7 punten: logo 3 · band en naam 2 · bedrijf, Komt voor, datum, geen privé 2)
@@ -339,7 +339,7 @@ ANTWOORDEN = [
     "BADGEHOUDER",
     # Deel 4: controletabel, kolom Klopt?
     *["x"] * 9,
-    # Deel 4: exitvraag (telt alleen als ingevuld)
+    # Deel 4: exitvraag (1 punt)
     "Ik sleep aan een hoekje van het logo, niet aan een zijkant: dan blijft de verhouding gelijk (ook goed: Ctrl + Z "
     "als het uitrekt)." + TELT_NIET + "'ik maak het kleiner' zonder hoekje.",
     # Extra (telt niet mee)

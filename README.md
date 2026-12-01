@@ -87,7 +87,7 @@ Nog niet in `_afspraken/klikpaden.md` gezet (op vraag van de hoofdsessie).
 | Een afbeelding invoegen (andere weg) | **Invoegen** › **Afbeelding** (niet gebruikt in de les) | Docs-help 97447 |
 | Precieze grootte | **Afbeeldingsopties** › **Grootte en rotatie** (niet gebruikt in de les) | Docs-help 97447 |
 | Aan een hoekje slepen: blijft de verhouding gelijk? | de lespagina en de dia's zeggen **ja** | zie *Wat nog moet blijken* |
-| Kleur van de band | werkbalk **Markeringskleur** (de markeerstift; niet **Achtergrondkleur**: dat is de kleur van de cel) | **niet nagelezen in de help**; kan afwijken |
+| Kleur van de band | werkbalk **Markeringskleur** (de markeerstift; niet **Achtergrondkleur**: dat is de kleur van de cel) | nagelezen in Documenten (Nederlands; de namen in de werkbalk: *Markeringskleur*, *Achtergrondkleur*, *Lettergrootte*), hoofdsessie, 01-12-2026 |
 | Lettergrootte, vet, centreren | het getal bij **Lettergrootte** in de werkbalk, **Ctrl + B**, **Ctrl + Shift + E** | zoals in les 04 en 05 |
 | Inleveren | **Inleveren** › venster **Je werk inleveren?** › **Inleveren** | `_afspraken/klikpaden.md` (demoleerling3, 15-10-2026) |
 
@@ -112,13 +112,13 @@ Nog niet in `_afspraken/klikpaden.md` gezet (op vraag van de hoofdsessie).
 
 Het ingevulde werkdocument staat in `werkdocument/sleutel/ON2_Naambadge - verbetersleutel.docx` (niet op GitHub; privé in Drive met `zet_sleutel_klaar.py`). Per criterium van § 22 (samen 20):
 
-- **Codewoord** bovenaan deel 4: **BADGEHOUDER** (leeg of fout = −2; een tikfout telt als juist). Let op: § 22 geeft ook 2 punten voor *codewoord en exitvraag ingevuld*; dat zou dubbel straffen.
+- **Codewoord** bovenaan deel 4: **BADGEHOUDER** (leeg of fout = −2; een tikfout telt als juist). Het codewoord geeft geen punten in § 22.
 - **Deel 1, vraag 1 (4 punten):** 8 rijen, 0,5 per rij. bedrijf, soort badge, datum, komt voor = Ja; uur van aankomst, gsm-nummer, nummerplaat, allergie = Nee.
 - **Deel 1, vraag 2 (1 punt):** een gsm-nummer is privé en iedereen kan de badge lezen. Niet: *omdat het niet nodig is*.
-- **Deel 1, vraag 3 (2 punten):** B (1), met twee juiste redenen (0,5 per reden).
+- **Deel 1, vraag 3 (3 punten):** B (1), met twee juiste redenen (1 per reden).
 - **Deel 2 (7 punten):** logo in het kader, niet uitgerekt (3: de verhouding ± 4,2 : 1 en het past in 8,5 × 5,5 cm); BEZOEKER in een blauwe band, de naam groot en vet (2); bedrijf, *Komt voor: Tom Peeters* en de datum 3 december 2026, geen privégegevens (2).
 - **Deel 3 (4 punten):** de badge van Dirk met logo, LEVERANCIER in een oranje band, naam groot en vet (2); bedrijf, *Toegang: alleen de laadkade*, datum en vraag 2 (2).
-- **Deel 4:** codewoord en exitvraag ingevuld (2).
+- **Deel 4 (1 punt):** de exitvraag juist: aan een hoekje slepen (niet aan een zijkant).
 
 Wat niet telt: het lettertype, de exacte lettergrootte, de tint blauw of oranje, een tikfout in een naam (een verkeerde naam of bedrijf telt wel).
 

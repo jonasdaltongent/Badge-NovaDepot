@@ -68,7 +68,7 @@ een **badgehouder** van **8,5 × 5,5 cm** (het formaat van een visitekaartje) en
 | **BEZOEKER** | blauw | iemand die een collega komt bezoeken; mag niet alleen rondlopen | *Komt voor:* de collega die hem begeleidt |
 | **LEVERANCIER** | oranje | een chauffeur die goederen brengt of ophaalt | *Toegang:* alleen de laadkade |
 
-**De notitie van Lotte** (in het werkdocument en op de lespagina, bewust met te veel gegevens; alles **fictief**, telefoon-
+**De notitie van Lotte** (alleen in het werkdocument, zoals sinds 19-11-2026 voor een tekst om mee te werken; bewust met te veel gegevens; alles **fictief**, telefoon-
 en nummerplaatgegevens zichtbaar fictief, e-mailadressen op `.example`):
 
 - **Yasmine Lambrecht**, technieker bij **Koeltechniek Verhaeghe**, komt om 10.00 uur voor **Tom Peeters** (onderhoud van de
@@ -164,7 +164,9 @@ een logo kleiner zonder dat het uitrekt?*
 **Wat (niet) telt** (`_afspraken/verbeteren.md`): de keuze van de gegevens en de inhoud van de badges, niet de exacte
 lettergrootte of het lettertype (de naam moet wel duidelijk de grootste tekst zijn). Een andere tint blauw of oranje is
 goed. Een tikfout in een naam is geen fout; een verkeerde naam of een verkeerd bedrijf wel. Bij vraag 2 en 4 telt een juiste
-reden, niet de zinsbouw. De exitvraag telt alleen als ingevuld.
+reden, niet de zinsbouw. De exitvraag krijgt 1 punt als ze juist is. Het codewoord geeft geen punten: leeg of fout is −2
+(`_afspraken/evaluatie-en-privacy.md`; hoofdsessie, 01-12-2026: eerst stond hier 2 punten voor codewoord en exitvraag, dat was
+dubbel).
 
 ## 15–17. Korte klassikale instructie en demonstratie (Ik doe → Jullie doen)
 
@@ -216,13 +218,13 @@ Op 20 punten, beoordeeld op het werkdocument.
 |---|---|
 | Deel 1: vraag 1, de tabel *Op de badge?* juist (8 rijen buiten het voorbeeld, 0,5 per rij) | 4 |
 | Deel 1: vraag 2, een juiste reden (privé: iedereen kan de badge lezen) | 1 |
-| Deel 1: vraag 3, badge B, met twee juiste redenen | 2 |
+| Deel 1: vraag 3, badge B (1), met twee juiste redenen (1 per reden) | 3 |
 | Deel 2: het logo staat in de badge van Yasmine, past in het kader en is niet uitgerekt | 3 |
 | Deel 2: BEZOEKER in een blauwe band, de naam is de grootste tekst en vet | 2 |
 | Deel 2: bedrijf, *Komt voor: Tom Peeters* en de datum (3 december 2026) juist, geen privégegevens | 2 |
 | Deel 3: de badge van Dirk: logo, LEVERANCIER in een oranje band, naam groot en vet | 2 |
 | Deel 3: bedrijf, *Toegang: alleen de laadkade*, de datum, en vraag 4 juist | 2 |
-| Laatste deel: codewoord en exitvraag ingevuld | 2 |
+| Laatste deel: de exitvraag juist (aan een hoekje slepen) | 1 |
 | **Totaal** | **20** |
 
 **Essentiële fouten** (altijd feedback): privégegevens op de badge (gsm-nummer, nummerplaat, allergie, geboortedatum,
