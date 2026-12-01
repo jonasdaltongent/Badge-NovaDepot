@@ -49,14 +49,14 @@ handeling, de uitleg in een blauw kader onderaan de stap, zes dia's.
 
 ### Stap 1 — Publiceren via GitHub Pages
 
-Nog niet gepubliceerd (wacht op het seintje van de hoofdsessie). Straks: repository `jonasdaltongent/Badge-NovaDepot`, Pages op `main`, map `/`:
+Gepubliceerd op 01-12-2026: repository `jonasdaltongent/Badge-NovaDepot`, Pages op `main`, map `/`:
 - **Lespagina:** <https://jonasdaltongent.github.io/Badge-NovaDepot/>
 - **Presentatie:** <https://jonasdaltongent.github.io/Badge-NovaDepot/presentatie.html>
 
 ### Stap 2 — De opdracht in Classroom, met de koppeling
 
-Nog niet gemaakt. Straks als **concept** per klas (`3ORLO 2027 - Informatica`, `4ORLOa 2027 - Informatica`, `4ORLOb 2027 - Informatica`), 20 punten, onderwerp *Digitale competenties*,
-ingepland een half uur vóór het lesuur: 3ORLO wo 2-12 om 8.45, 4ORLOb wo 2-12 om 9.55, 4ORLOa do 3-12 om 13.15. Bijlagen: de lespagina (link) en `ON2_Naambadge` (kopie per leerling).
+Op 01-12-2026 als **concept** gemaakt per klas (`3ORLO 2027 - Informatica`, `4ORLOa 2027 - Informatica`, `4ORLOb 2027 - Informatica`), 20 punten, onderwerp *Digitale competenties* (opdracht-id's: 3ORLO 162877397317, 4ORLOa 25628552681, 4ORLOb 25628536053),
+in te plannen een half uur vóór het lesuur (door de hoofdsessie): 3ORLO wo 2-12 om 8.45, 4ORLOb wo 2-12 om 9.55, 4ORLOa do 3-12 om 13.15. Bijlagen: de lespagina (link) en `ON2_Naambadge` (kopie per leerling).
 
 ```bash
 python3 "/Volumes/Littlecisboy/Google drive/Toegepaste Informatica/_tools/zet_opdracht_klaar.py" "/Volumes/Littlecisboy/Google drive/Toegepaste Informatica/2026-2027/W13 - Les 19 - ORLO - De naambadge" --proef
@@ -78,7 +78,7 @@ In Classroom: **Bijvoegen** › **Link** (de lespagina) en **Bijvoegen** › **D
 
 ### 2b. Nagelezen klikpaden
 
-Nog niet in `_afspraken/klikpaden.md` gezet (op vraag van de hoofdsessie).
+Staat sinds 01-12-2026 ook in `_afspraken/klikpaden.md`.
 
 | Handeling | Klikpad / naam | Bron |
 |---|---|---|
