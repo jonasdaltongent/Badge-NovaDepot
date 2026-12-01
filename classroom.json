@@ -1,0 +1,27 @@
+{
+  "_uitleg": "Wordt gelezen door _tools/zet_opdracht_klaar.py (zie _tools/CLASSROOM-KOPPELING.md). Dit bestand staat openbaar op GitHub: zet hier nooit een e-mailadres of wachtwoord in. {deadline} vult het script zelf in; de deadline komt uit lesdoelen.json.",
+  "titel": "Onthaal 2 — De naambadge",
+  "onderwerp": "Digitale competenties",
+  "klassen": [
+    "3ORLO",
+    "4ORLOa",
+    "4ORLOb"
+  ],
+  "punten": 20,
+  "instructie": [
+    "1. Open de lespagina (link) en je werkdocument ON2_Naambadge.",
+    "2. Je maakt twee badges in je werkdocument. Het logo kopieer je van de lespagina.",
+    "3. Klik op Inleveren, ten laatste {deadline}."
+  ],
+  "bijlagen": [
+    {
+      "soort": "link",
+      "url": "https://jonasdaltongent.github.io/Badge-NovaDepot/"
+    },
+    {
+      "soort": "kopie",
+      "bestand": "werkdocument/ON2_Naambadge.docx",
+      "naam": "ON2_Naambadge"
+    }
+  ]
+}

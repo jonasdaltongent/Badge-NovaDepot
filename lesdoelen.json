@@ -1,0 +1,25 @@
+{
+  "lesid": "novadepot-badge",
+  "lesnr": "19",
+  "titel": "Onthaal 2 - De naambadge (een toegangsbewijs met logo voor een bezoeker en een leverancier)",
+  "week": 13,
+  "schooljaar": "2026-2027",
+  "datum": "2026-12-02",
+  "_opmerking_datum": "Uur 2 van W13: 3ORLO wo 2 dec (2de uur, 9.15-10.05), 4ORLOb wo 2 dec (3de uur, 10.25-11.15), 4ORLOa do 3 dec (7de uur, 13.45-14.35).",
+  "klasgroepen": [
+    "ORLO"
+  ],
+  "_opmerking_klasgroepen": "De klasgroepcode moet 'ORLO' zijn: daarmee telt het blad 'ORLO' de regels op. De echte klasnamen staan hieronder.",
+  "klasnaam": "3ORLO, 4ORLOa, 4ORLOb",
+  "finaliteit": "arbeidsmarktgerichte finaliteit",
+  "lesduur_minuten": 50,
+  "evaluatie": "formatief",
+  "deadline": "2026-12-04T20:00",
+  "bron": "https://github.com/jonasdaltongent/Badge-NovaDepot",
+  "doelen": [
+    {"code": "BK2_02.11.04", "rol": "kern"},
+    {"code": "BK2_02.05.02", "rol": "kern"},
+    {"code": "BV2_04.02", "rol": "ondersteunend"},
+    {"code": "BV2_04.04", "rol": "ondersteunend"}
+  ]
+}

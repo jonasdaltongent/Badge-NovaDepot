@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De naambadge · dia's · NovaDepot</title>
+  <link rel="icon" href="assets/novadepot-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/slides.css">
+  <style>
+    .klok { font-size: 22px; color: #4D5573; }
+    .compact .two { flex: 0 0 auto; }
+    .steps1 { margin: 0; padding-left: 1.2em; }
+    .steps1 li { font-size: 27px; margin-bottom: 10px; }
+    .steps1 li:last-child { margin-bottom: 0; }
+    .compact .steps1 li { font-size: 24px; margin-bottom: 5px; }
+    .qhead { font-size: 26px; font-weight: 700; margin: 0 0 6px; line-height: 1.3; }
+    .qcol .opt { font-size: 24px; padding: 7px 16px; }
+    .slide[data-answer] .answer { margin-top: 10px; padding: 10px 16px; font-size: 23px; }
+    .kijk { font-size: 22px; color: #4D5573; margin: 10px 0 0; }
+    .wijs { box-shadow: 0 0 0 3px #fff, 0 0 0 7px #C5221F; position: relative; }
+    .ui { font-weight: 700; color: var(--navy-deep); background: var(--peri-soft); padding: 0 8px; border-radius: 6px; white-space: nowrap; }
+    /* dia 3: het bericht van Lotte en twee badges als skelet */
+    .lotte { background: #FFFDF3; border: 2px solid #E3D9A8; border-left: 8px solid #E0B94A; border-radius: 12px; padding: 14px 20px; font-size: 24px; line-height: 1.3; }
+    .lotte b { color: var(--navy-deep); display: block; margin-bottom: 8px; font-size: 22px; }
+    .lotte p { margin: 0 0 8px; } .lotte p:last-child { margin-bottom: 0; }
+    .bmrij { display: flex; gap: 24px; }
+    .bm { width: 340px; aspect-ratio: 8.5 / 5.5; background: #fff; border: 3px dotted #5F6368; border-radius: 8px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; align-items: center; box-shadow: 0 6px 18px rgba(29,35,64,.14); }
+    .bm img { align-self: flex-start; width: 130px; height: auto; }
+    .bm-band { align-self: stretch; text-align: center; color: #fff; font-weight: 700; font-size: 20px; letter-spacing: .06em; border-radius: 3px; }
+    .bm-band.blauw { background: #2E62C6; } .bm-band.oranje { background: #E87C14; }
+    .bm-naam { width: 62%; height: 18px; border-radius: 6px; background: #5B6485; }
+    .bm-tekst { font-size: 19px; color: #4D5573; }
+    .bm-lijn { width: 50%; height: 9px; border-radius: 4px; background: #D5DAEE; }
+    .bmcap { text-align: center; font-size: 21px; font-weight: 700; color: var(--navy-deep); margin: 6px 0 0; }
+    /* dia 4: het logo met vierkantjes */
+    .demo { display: grid; grid-template-columns: 520px 1fr; gap: 40px; align-items: start; margin-top: 6px; }
+    .docvak { background: #fff; border: 3px dotted #5F6368; border-radius: 8px; padding: 26px 30px 30px; box-shadow: 0 6px 18px rgba(29,35,64,.14); }
+    .hk { position: relative; display: inline-block; margin: 14px 14px 18px; border: 3px solid #1A73E8; line-height: 0; }
+    .hk img { width: 330px; height: auto; display: block; }
+    .hk i { position: absolute; width: 18px; height: 18px; background: #fff; border: 3px solid #1A73E8; box-sizing: border-box; }
+    .hk .nw { left: -11px; top: -11px; } .hk .ne { right: -11px; top: -11px; } .hk .sw { left: -11px; bottom: -11px; } .hk .se { right: -11px; bottom: -11px; }
+    .hk .n { left: calc(50% - 9px); top: -11px; } .hk .s { left: calc(50% - 9px); bottom: -11px; }
+    .hk .w { left: -11px; top: calc(50% - 9px); } .hk .e { right: -11px; top: calc(50% - 9px); }
+    .hk .se.wijs { box-shadow: 0 0 0 4px #fff, 0 0 0 8px #C5221F; }
+    .zo { font-size: 22px; color: #4D5573; margin: 8px 0 0; }
+    .demo .steps1 li { font-size: 28px; margin-bottom: 16px; }
+    code { font-family: Consolas, "Courier New", monospace; background: var(--peri-soft); padding: 0 6px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+<div class="hud"><span id="counter"></span> · <kbd>→</kbd> verder · <kbd>F</kbd> volledig scherm · <kbd>N</kbd> notities</div>
+<div class="deck"><div class="stage">
+
+<!-- 1 · vaste startdia -->
+<section class="slide start">
+  <div class="start-kop">
+    <div>
+      <p class="kicker">Toegepaste Informatica · les 19</p>
+      <h1>De naambadge</h1>
+    </div>
+    <span class="start-zo">Zo start je</span>
+  </div>
+  <ol class="startroute">
+    <li><div class="sr-beeld"><div class="pc-scherm"><span class="pc-avatar"></span><span class="pc-veld">••••••</span></div><div class="pc-voet"></div></div><span class="sr-tekst">Meld je aan op de computer.</span></li>
+    <li><div class="sr-beeld"><span class="url-balk"><img class="logo" src="assets/logos/classroom.svg" alt="">classroom.google.com</span><span class="url-knop">Inloggen</span></div><span class="sr-tekst">Ga in Chrome naar Classroom. Klik op <span class="knop">Inloggen</span>.</span></li>
+    <li><div class="sr-beeld"><span class="login-veld">…<b>@dalton.gent</b></span><span class="login-veld">••••••••</span></div><span class="sr-tekst">Log in met je schoolaccount.</span></li>
+    <li><div class="sr-beeld"><div class="lesgroep"><span class="lesgroep-kop">… 2027 - Informatica</span></div></div><span class="sr-tekst">Klik op je klas: 3ORLO, 4ORLOa of 4ORLOb.</span></li>
+    <li><div class="sr-beeld"><div class="tabs"><span class="tab-grijs"></span><span class="tab-aan">Schoolwerk</span><span class="tab-grijs"></span></div></div><span class="sr-tekst">Klik op <span class="knop">Schoolwerk</span>.</span></li>
+    <li><div class="sr-beeld"><span class="opdr-rij"><span class="opdr-ic"></span>Les 6 — De naambadge</span><span class="opdr-link">Instructies bekijken</span></div><span class="sr-tekst">Klik op de opdracht › <span class="knop">Instructies bekijken</span>.</span></li>
+    <li><div class="sr-beeld"><span class="bijl-chip aan"><img class="logo" src="assets/logos/lespagina.webp" alt="">Lespagina · Les 19</span></div><span class="sr-tekst">Klik op de lespagina.</span></li>
+    <li class="klaar">Klaar? Laat de lespagina open en kijk naar het bord.</li>
+  </ol>
+  <template class="note">
+    <p><strong>Instructie, 0–1'. De vaste startdia</strong> (elke les dezelfde). Laat ze op het bord staan terwijl de leerlingen aanmelden.</p>
+    <p>Het <strong>wachtwoord van de computers</strong> staat niet op de dia: de dia's staan openbaar online. Zeg het, of schrijf het op het bord.</p>
+    <p>Ga verder zodra de meesten de lespagina open hebben.</p>
+  </template>
+</section>
+
+<!-- 2 · lesstart -->
+<section class="slide met-mascotte" data-answer>
+  <img class="mascotte" src="assets/mascotte/dalton_denken.webp" alt="" width="240" height="240">
+  <p class="kicker">Lesstart · 3 minuten</p>
+  <h2>Weet je het nog?</h2>
+  <div class="qcol">
+    <p class="qhead">In les 18 zocht je wie nog binnen was. Waarop filterde je?</p>
+    <div class="opts">
+      <div class="opt right"><span class="n">1</span>Op een lege <em>Vertrek</em></div>
+      <div class="opt"><span class="n">2</span>Op een lege <em>Aankomst</em></div>
+      <div class="opt"><span class="n">3</span>Op een lege <em>Bedrijf</em></div>
+    </div>
+  </div>
+  <p class="answer">Een bezoeker zonder vertrekuur is nog binnen. Maar hoe weet een collega in het magazijn dat die bezoeker er mag zijn? Aan zijn <strong>badge</strong>. Die maak je vandaag.</p>
+  <template class="note">
+    <p><strong>Lesstart (3'), ophalen uit les 18 (de dag ervoor).</strong> Vraag met vingers (1, 2 of 3); druk daarna op → voor het antwoord (1). Dan de brug, hardop: <em>"Een bezoeker die nog binnen is: hoe weet een collega in het magazijn dat hij hier mag zijn? Hij draagt een badge. Die maken we vandaag."</em></p>
+    <p>Gaat het te traag, ga dan na het antwoord meteen door: de instructie is maar 10 minuten.</p>
+  </template>
+</section>
+
+<!-- 3 · lesdoel en eindproduct -->
+<section class="slide compact">
+  <p class="kicker">Ik doe · dit maak je vandaag · kijk naar de twee badges</p>
+  <h2 style="margin-bottom:10px">Twee badges voor het onthaal</h2>
+  <div class="two" style="grid-template-columns: 1fr 1.5fr; gap: 28px; align-items: start">
+    <div class="lotte"><b>Een bericht van Lotte Maes (personeelsdienst)</b>
+      <p>Donderdag 3 december komen er twee mensen die een badge nodig hebben: een bezoeker en een chauffeur. Zet op de badge wat erop hoort.</p>
+    </div>
+    <div>
+      <div class="bmrij" role="img" aria-label="Tekening van twee badges: links een bezoekersbadge met het logo, een blauwe band BEZOEKER en de regel Komt voor; rechts een leveranciersbadge met het logo, een oranje band LEVERANCIER en de regel Toegang: alleen de laadkade.">
+        <div><div class="bm"><img src="assets/novadepot-logo.png" alt=""><span class="bm-band blauw">BEZOEKER</span><span class="bm-naam"></span><span class="bm-tekst">Komt voor: …</span><span class="bm-lijn"></span></div><p class="bmcap">Voor Yasmine</p></div>
+        <div><div class="bm"><img src="assets/novadepot-logo.png" alt=""><span class="bm-band oranje">LEVERANCIER</span><span class="bm-naam"></span><span class="bm-tekst">Toegang: alleen de laadkade</span><span class="bm-lijn"></span></div><p class="bmcap">Voor Dirk</p></div>
+      </div>
+    </div>
+  </div>
+  <p class="kijk">Eerst kies je wat op de badge hoort. Dan maak je ze in je werkdocument.</p>
+  <template class="note">
+    <p><strong>Ik doe, 1'. Lesdoel en eindproduct.</strong> Lees het bericht van Lotte voor. <em>"Lotte vraagt het onthaal twee badges klaar te maken. Een bezoeker en een chauffeur krijgen een andere badge: een andere kleur en een andere regel. Eerst kiezen jullie wat er op hoort, dan maken jullie ze."</em></p>
+    <p>Dit is een nieuw soort tekening (het skelet van de badge): lees ze één keer hardop. De grijze balkjes zijn plaatsen waar jullie zelf typen. De gedotte lijn is de rand om te knippen. De badges passen in een badgehouder van het formaat van een visitekaartje.</p>
+  </template>
+</section>
+
+<!-- 4 · demo: een logo in een kader -->
+<section class="slide compact">
+  <p class="kicker">Ik doe · demo · kijk naar het rode kader</p>
+  <h2 style="margin-bottom:6px">Het logo in je badge</h2>
+  <div class="demo">
+    <div class="docvak" role="img" aria-label="Tekening van het logo van NovaDepot in een kader met acht vierkantjes. Het vierkantje rechtsonder, een hoekje, staat in een rood kader. Slepen aan een hoekje houdt de verhouding. Slepen aan een zijkant rekt het logo uit.">
+      <div class="hk"><img src="assets/novadepot-logo.png" alt=""><i class="nw"></i><i class="n"></i><i class="ne"></i><i class="w"></i><i class="e"></i><i class="sw"></i><i class="s"></i><i class="se wijs"></i></div>
+    </div>
+    <div>
+      <ol class="steps1">
+        <li class="reveal-item">Rechtsklik op het logo op de lespagina › <span class="ui">Afbeelding kopiëren</span>.</li>
+        <li class="reveal-item">Klik in het kader van je werkdocument. <strong>Ctrl</strong> + <strong>V</strong>.</li>
+        <li class="reveal-item">Klik op het logo. Sleep aan een <strong>hoekje</strong>.</li>
+        <li class="reveal-item">Sleep aan een <strong>zijkant</strong>: het logo rekt uit. <strong>Ctrl</strong> + <strong>Z</strong>.</li>
+      </ol>
+      <p class="zo">De tekst en de kleur van de band staan in je werkdocument en op de lespagina.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p><strong>Ik doe, 5'. Demo in Google Documenten op het bord, hardop denkend.</strong> Alleen wat nieuw is. De tekening is nieuw: lees ze hardop. <em>"Dit is het logo, met een kader van vierkantjes rondom. Dat verschijnt als je op het logo klikt. Het vierkantje rechtsonder is een hoekje."</em></p>
+    <p>Druk vier keer op → en doe elke stap echt, in een leeg document met een tabel van één cel. (1) Open de lespagina, rechtsklik op het logo en kies <em>Afbeelding kopiëren</em>. (2) Klik in het kader, Ctrl + V; zeg dat het even kan duren. (3) Klik op het logo, sleep aan een hoekje: de verhouding blijft. (4) Sleep nu bewust aan een zijkant: het logo rekt uit, zeg dat dat een fout is; herstel met Ctrl + Z.</p>
+    <p><strong>Niet voordoen:</strong> de tabel en de gegevens (deel 1, voorbeeldrij in het werkdocument) en de tekst typen (gekend uit les 02 en 03). Controleer vooraf of het logo plakt in lokaal 18 en of de verhouding blijft bij een hoekje.</p>
+  </template>
+</section>
+
+<!-- 5 · controle -->
+<section class="slide" data-answer>
+  <p class="kicker">Controle · iedereen antwoordt</p>
+  <h2>Het logo kleiner maken</h2>
+  <div class="qcol">
+    <p class="qhead">Je wil het logo kleiner, zonder dat het uitrekt. Waar sleep je?</p>
+    <div class="opts">
+      <div class="opt right"><span class="n">1</span>Aan een hoekje</div>
+      <div class="opt"><span class="n">2</span>Aan de rechterkant</div>
+      <div class="opt"><span class="n">3</span>Aan de onderkant</div>
+    </div>
+  </div>
+  <p class="answer">Aan een hoekje: dan blijft de verhouding gelijk. Aan een zijkant wordt het logo smaller of platter. Fout gedaan? <strong>Ctrl</strong> + <strong>Z</strong>.</p>
+  <template class="note">
+    <p><strong>Controle (2'). Iedereen antwoordt tegelijk</strong> met 1, 2 of 3 vingers; druk daarna op → voor het antwoord (1). Onthoud wie 2 of 3 toont: zij blijven bij het begin van de keuzewerktijd even bij jou.</p>
+  </template>
+</section>
+
+<!-- 6 · zo werk je verder -->
+<section class="slide compact met-mascotte">
+  <img class="mascotte" src="assets/mascotte/dalton_laptop.webp" alt="" width="240" height="240">
+  <p class="kicker">Keuzewerktijd · <span class="eindtijd">40 minuten</span></p>
+  <h2>Zo werk je verder</h2>
+  <div class="two" style="grid-template-columns: 1.6fr 1fr">
+    <div>
+      <ol class="steps1 kloklijst" data-instructie="10" data-lesmomenten="2026-12-02/9.15/10.05/3ORLO/2;2026-12-02/10.25/11.15/4ORLOb/3;2026-12-03/13.45/14.35/4ORLOa/7" data-beltijden="8.25-9.15 9.15-10.05 10.25-11.15 11.15-12.05 12.05-12.55 13.45-14.35 14.35-15.25 15.25-16.15 16.15-17.05">
+        <li data-min="3" data-samen>Stap 1 samen: werkdocument en bericht van Lotte <span class="klok tijd">samen &#10003;</span></li>
+        <li data-min="5">Wat hoort op de badge? <span class="klok tijd">5'</span></li>
+        <li data-min="16">De badge van Yasmine <span class="klok tijd">16'</span></li>
+        <li data-min="9">De badge van Dirk <span class="klok tijd">9'</span></li>
+        <li data-min="7">Inleveren <span class="klok tijd">7'</span></li>
+      </ol>
+    </div>
+    <div class="panel navy">
+      <p style="font-size:24px"><strong>Vast?</strong><br>1. Het blauwe kader in de stap, of <em>Toon stapjes</em><br>2. Je buur<br>3. Ik</p>
+    </div>
+  </div>
+  <p class="klok" style="margin-top:14px;font-size:24px">
+    <strong>Alles staat in de opdracht in <span class="met-logo"><img class="logo" src="assets/logos/classroom.svg" alt="">Google Classroom</span></strong> <em>Onthaal 2 — De naambadge</em>: de lespagina en rechts onder <em>Jouw werk</em> je werkdocument ON2_Naambadge.<br>Adres: jonasdaltongent.github.io/Badge-NovaDepot/ <!-- PAS AAN als het adres verandert --></p>
+  <template class="note">
+    <p><strong>Keuzewerktijd.</strong> Laat deze dia staan zolang ze werken. De kloktijden komen uit de planning; <strong>T</strong> rekent opnieuw vanaf nu.</p>
+    <p><strong>Stap 1 doen ze nu samen (3').</strong> Zeg: <em>"Open de lespagina en klik op stap 1. Zoek je werkdocument op en lees het bericht van Lotte. Typ in het lichtblauwe vak. Steek je duim op als je werkdocument openstaat."</em> Wie op de vorige dia 2 of 3 koos, of er niet geraakt, blijft 3 tot 5 minuten bij jou; de rest gaat verder met deel 1.</p>
+    <p>Eerste rondgang (stap 1 en 2): zeggen ze Nee bij gsm-nummer, nummerplaat en allergie? Staat het logo in het kader en is het niet uitgerekt (aan een hoekje gesleept)? Is de naam de grootste tekst? Tweede rondgang (stap 3): staat Dirk in het tweede kader, met een oranje band en Toegang: alleen de laadkade?</p>
+    <p><strong>Laatste minuut:</strong> noem de exitvraag in deel 4 van het werkdocument (<em>een logo kleiner maken zonder uitrekken</em>), en zeg mondeling dat wie niet klaar is, toch inlevert, of thuis afwerkt vóór vrijdag 4 december om 20.00 uur. Wie vraagt hoe hij inlevert: kijk eerst onder de drie vragen van de zelftest in stap 4. Wie vertrekt, logt uit of drukt op Windows + L.</p>
+  </template>
+</section>
+
+</div></div>
+<div class="notes" id="notes"></div>
+<script src="js/slides.js"></script>
+</body>
+</html>

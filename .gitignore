@@ -1,0 +1,8 @@
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+desktop.ini
+# de verbetersleutel: nooit op GitHub (_afspraken/werkdocument-en-bronbestanden.md)
+werkdocument/sleutel/
