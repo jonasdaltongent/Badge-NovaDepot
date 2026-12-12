@@ -230,7 +230,15 @@ Op 20 punten, beoordeeld op het werkdocument.
 **Essentiële fouten** (altijd feedback): privégegevens op de badge (gsm-nummer, nummerplaat, allergie, geboortedatum,
 e-mail); een uitgerekt logo; de naam even klein als de rest (van op afstand onleesbaar); de verkeerde soort badge.
 
-**Jonas' beslissingen bij het verbeteren** (met datum, zonder namen): nog geen.
+**Jonas' beslissingen bij het verbeteren** (met datum, zonder namen):
+
+- 12-12-2026 (Jonas): te laat telt pas na vrijdag 11 december 2026, 20.00 uur. De leerlingen mochten de badge pas de week
+  later maken; in Classroom stond vrijdag 4 december (`deadline` in `_tools/verbeteren-uitzonderingen.json`).
+- 12-12-2026 (de voorstellen van de AI, door Jonas gekozen):
+  - Vraag 3: badge A gekozen, met twee redenen die wel gelden voor een goede badge: keuze 0, elke reden ½ (1 van 3).
+  - Een logo dat in de badge staat en past, maar uitgerekt is: 2 van 3 voor criterium 4.
+  - Badges die alleen een geplakte afbeelding zijn, zonder tekst in het vak: 0 voor criterium 4 tot 8 (vraag 4 telt
+    wel). De badge moet in het vak zelf gemaakt worden.
 
 
 ## 23. Feedback
